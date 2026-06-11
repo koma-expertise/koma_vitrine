@@ -1,1 +1,6 @@
-/.traces
+# Dépendances npm
+node_modules/
+
+# Logs npm
+npm-debug.log*
+
